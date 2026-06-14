@@ -1,0 +1,77 @@
+.top-nav[b-mrtm7jj0w3] {
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 40px;
+
+    background-color: rgba(13, 17, 23, 0.95);
+
+    backdrop-filter: blur(10px);
+
+    border-bottom: 1px solid #21262d;
+}
+
+.logo[b-mrtm7jj0w3] {
+
+    font-size: 1.4rem;
+
+    font-weight: bold;
+
+    color: #60a5fa;
+}
+
+.nav-links[b-mrtm7jj0w3] {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+.nav-links a[b-mrtm7jj0w3] {
+
+    text-decoration: none;
+
+    color: #f8fafc;
+
+    transition: 0.3s;
+}
+
+.nav-links a:hover[b-mrtm7jj0w3] {
+
+    color: #60a5fa;
+}
+
+.github-btn[b-mrtm7jj0w3] {
+
+    padding: 10px 18px;
+
+    border: 1px solid #60a5fa;
+
+    border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+
+    .top-nav[b-mrtm7jj0w3] {
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .nav-links[b-mrtm7jj0w3] {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+}

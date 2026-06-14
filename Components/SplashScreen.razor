@@ -1,0 +1,34 @@
+@rendermode InteractiveServer
+
+@if (MostrarSplash)
+{
+    <div class="splash-screen">
+        <h1>Bem-vindo</h1>
+        <p>Portfólio de Ifeson Jonas</p>
+    </div>
+}
+
+@code {
+
+    private bool MostrarSplash = true;
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        if (firstRender)
+        {
+            
+            Console.WriteLine("Splash iniciado.");
+            
+            await Task.Delay(10000);
+
+            MostrarSplash = false;
+
+            Console.WriteLine("Splash finalizado.");
+
+            
+            await InvokeAsync(StateHasChanged);
+        
+        }
+    }
+
+}
