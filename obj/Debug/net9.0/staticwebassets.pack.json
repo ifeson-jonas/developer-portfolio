@@ -9,6 +9,10 @@
       "PackagePath": "staticwebassets/app.css"
     },
     {
+      "Id": "/home/jonas/Portifolio/wwwroot/app.js",
+      "PackagePath": "staticwebassets/app.js"
+    },
+    {
       "Id": "/home/jonas/Portifolio/wwwroot/favicon.png",
       "PackagePath": "staticwebassets/favicon.png"
     },

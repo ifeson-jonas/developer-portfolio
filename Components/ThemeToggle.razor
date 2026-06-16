@@ -1,0 +1,25 @@
+@rendermode InteractiveServer
+@inject IJSRuntime JS
+
+
+
+<div class="theme-container">
+    <button class="theme-toggle" @onclick="AlternarTema">
+        @(temaEscuro ? "☀️" : "🌙")
+    </button>
+</div>
+
+@code {
+    private bool temaEscuro = true;
+
+    private async Task AlternarTema()
+    {
+        temaEscuro = !temaEscuro;
+
+        var tema = temaEscuro ? "dark" : "light";
+
+        await JS.InvokeVoidAsync("setTheme", tema);
+
+        StateHasChanged();
+    }
+}

@@ -76,4 +76,6 @@
 /home/jonas/Portifolio/obj/Debug/net9.0/Portifolio.pdb
 /home/jonas/Portifolio/obj/Debug/net9.0/Portifolio.genruntimeconfig.cache
 /home/jonas/Portifolio/obj/Debug/net9.0/ref/Portifolio.dll
-/home/jonas/Portifolio/obj/Debug/net9.0/compressed/umjkauogtc-9qmu5rjyfa.gz
+/home/jonas/Portifolio/obj/Debug/net9.0/Portifolio.sourcelink.json
+/home/jonas/Portifolio/obj/Debug/net9.0/compressed/0f16hqgva8-z3x44extm9.gz
+/home/jonas/Portifolio/obj/Debug/net9.0/compressed/umjkauogtc-7ni3ogtpy9.gz
